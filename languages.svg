@@ -29,8 +29,18 @@
 <text x="24" y="34" class="title">Top Languages</text>
 <clipPath id="bar"><rect x="24" y="48" width="342" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-  <rect x="24.0" y="48" width="342.0" height="10" fill="#3572A5"/>
+  <rect x="24.0" y="48" width="277.2" height="10" fill="#7355dd"/>
+  <rect x="301.2" y="48" width="30.9" height="10" fill="#3178c6"/>
+  <rect x="332.1" y="48" width="27.0" height="10" fill="#3572A5"/>
+  <rect x="359.1" y="48" width="4.6" height="10" fill="#663399"/>
+  <rect x="363.7" y="48" width="2.0" height="10" fill="#384d54"/>
+  <rect x="365.5" y="48" width="2.0" height="10" fill="#e34c26"/>
 </g>
-<g class="fade" style="animation-delay:0.10s"><circle cx="29" cy="85" r="5" fill="#3572A5"/><text x="42" y="90" class="row">Python <tspan fill="#8b949e">100.0%</tspan></text></g>
-<text x="376" y="182" text-anchor="end" class="sub" style="font-size:10px">updated 2026-12-14 14:15 UTC</text>
+<g class="fade" style="animation-delay:0.10s"><circle cx="29" cy="85" r="5" fill="#7355dd"/><text x="42" y="90" class="row">C# <tspan fill="#8b949e">81.1%</tspan></text></g>
+<g class="fade" style="animation-delay:0.18s"><circle cx="209" cy="85" r="5" fill="#3178c6"/><text x="222" y="90" class="row">TypeScript <tspan fill="#8b949e">9.0%</tspan></text></g>
+<g class="fade" style="animation-delay:0.26s"><circle cx="29" cy="109" r="5" fill="#3572A5"/><text x="42" y="114" class="row">Python <tspan fill="#8b949e">7.9%</tspan></text></g>
+<g class="fade" style="animation-delay:0.34s"><circle cx="209" cy="109" r="5" fill="#663399"/><text x="222" y="114" class="row">CSS <tspan fill="#8b949e">1.4%</tspan></text></g>
+<g class="fade" style="animation-delay:0.42s"><circle cx="29" cy="133" r="5" fill="#384d54"/><text x="42" y="138" class="row">Dockerfile <tspan fill="#8b949e">0.5%</tspan></text></g>
+<g class="fade" style="animation-delay:0.50s"><circle cx="209" cy="133" r="5" fill="#e34c26"/><text x="222" y="138" class="row">HTML <tspan fill="#8b949e">0.1%</tspan></text></g>
+<text x="376" y="182" text-anchor="end" class="sub" style="font-size:10px">updated 2026-12-14 16:57 UTC</text>
 </svg>

@@ -29,7 +29,7 @@
 <line x1="267" y1="35" x2="267" y2="150" stroke="#30363d"/>
 <line x1="533" y1="35" x2="533" y2="150" stroke="#30363d"/>
 <g class="fade" style="animation-delay:.1s" text-anchor="middle">
-  <text x="133" y="92" class="big">28</text>
+  <text x="133" y="92" class="big">41</text>
   <text x="133" y="124" class="label">Total Contributions</text>
   <text x="133" y="146" class="sub">Nov 18 - Present</text>
 </g>
@@ -49,5 +49,5 @@
   <text x="667" y="124" class="label">Longest Streak</text>
   <text x="667" y="146" class="sub">Nov 18 - Nov 21</text>
 </g>
-<text x="786" y="180" text-anchor="end" class="sub" style="font-size:10px">updated 2026-12-14 14:15 UTC</text>
+<text x="786" y="180" text-anchor="end" class="sub" style="font-size:10px">updated 2026-12-14 16:57 UTC</text>
 </svg>
