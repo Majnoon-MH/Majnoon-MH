@@ -29,20 +29,20 @@
 <text x="24" y="34" class="title">Top Languages</text>
 <clipPath id="bar"><rect x="24" y="48" width="342" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-  <rect x="24.0" y="48" width="230.8" height="10" fill="#00B4AB"/>
-  <rect x="254.8" y="48" width="43.3" height="10" fill="#3572A5"/>
-  <rect x="298.1" y="48" width="39.7" height="10" fill="#e34c26"/>
-  <rect x="337.8" y="48" width="18.1" height="10" fill="#f1e05a"/>
-  <rect x="355.9" y="48" width="9.7" height="10" fill="#012456"/>
-  <rect x="365.6" y="48" width="2.0" height="10" fill="#C1F12E"/>
-  <rect x="365.8" y="48" width="2.0" height="10" fill="#8b949e"/>
+  <rect x="24.0" y="48" width="217.1" height="10" fill="#00B4AB"/>
+  <rect x="241.1" y="48" width="40.9" height="10" fill="#e34c26"/>
+  <rect x="282.0" y="48" width="40.7" height="10" fill="#3572A5"/>
+  <rect x="322.7" y="48" width="32.4" height="10" fill="#f1e05a"/>
+  <rect x="355.0" y="48" width="9.1" height="10" fill="#012456"/>
+  <rect x="364.2" y="48" width="2.0" height="10" fill="#C1F12E"/>
+  <rect x="365.4" y="48" width="2.0" height="10" fill="#8b949e"/>
 </g>
-<g class="fade" style="animation-delay:0.10s"><circle cx="29" cy="85" r="5" fill="#00B4AB"/><text x="42" y="90" class="row">Dart <tspan fill="#8b949e">67.5%</tspan></text></g>
-<g class="fade" style="animation-delay:0.18s"><circle cx="209" cy="85" r="5" fill="#3572A5"/><text x="222" y="90" class="row">Python <tspan fill="#8b949e">12.6%</tspan></text></g>
-<g class="fade" style="animation-delay:0.26s"><circle cx="29" cy="109" r="5" fill="#e34c26"/><text x="42" y="114" class="row">HTML <tspan fill="#8b949e">11.6%</tspan></text></g>
-<g class="fade" style="animation-delay:0.34s"><circle cx="209" cy="109" r="5" fill="#f1e05a"/><text x="222" y="114" class="row">JavaScript <tspan fill="#8b949e">5.3%</tspan></text></g>
-<g class="fade" style="animation-delay:0.42s"><circle cx="29" cy="133" r="5" fill="#012456"/><text x="42" y="138" class="row">PowerShell <tspan fill="#8b949e">2.8%</tspan></text></g>
-<g class="fade" style="animation-delay:0.50s"><circle cx="209" cy="133" r="5" fill="#C1F12E"/><text x="222" y="138" class="row">Batchfile <tspan fill="#8b949e">0.1%</tspan></text></g>
-<g class="fade" style="animation-delay:0.58s"><circle cx="29" cy="157" r="5" fill="#8b949e"/><text x="42" y="162" class="row">Other <tspan fill="#8b949e">0.0%</tspan></text></g>
-<text x="376" y="182" text-anchor="end" class="sub" style="font-size:10px">updated 2026-12-15 02:02 UTC</text>
+<g class="fade" style="animation-delay:0.10s"><circle cx="29" cy="85" r="5" fill="#00B4AB"/><text x="42" y="90" class="row">Dart <tspan fill="#8b949e">63.5%</tspan></text></g>
+<g class="fade" style="animation-delay:0.18s"><circle cx="209" cy="85" r="5" fill="#e34c26"/><text x="222" y="90" class="row">HTML <tspan fill="#8b949e">12.0%</tspan></text></g>
+<g class="fade" style="animation-delay:0.26s"><circle cx="29" cy="109" r="5" fill="#3572A5"/><text x="42" y="114" class="row">Python <tspan fill="#8b949e">11.9%</tspan></text></g>
+<g class="fade" style="animation-delay:0.34s"><circle cx="209" cy="109" r="5" fill="#f1e05a"/><text x="222" y="114" class="row">JavaScript <tspan fill="#8b949e">9.5%</tspan></text></g>
+<g class="fade" style="animation-delay:0.42s"><circle cx="29" cy="133" r="5" fill="#012456"/><text x="42" y="138" class="row">PowerShell <tspan fill="#8b949e">2.7%</tspan></text></g>
+<g class="fade" style="animation-delay:0.50s"><circle cx="209" cy="133" r="5" fill="#C1F12E"/><text x="222" y="138" class="row">Batchfile <tspan fill="#8b949e">0.4%</tspan></text></g>
+<g class="fade" style="animation-delay:0.58s"><circle cx="29" cy="157" r="5" fill="#8b949e"/><text x="42" y="162" class="row">Other <tspan fill="#8b949e">0.2%</tspan></text></g>
+<text x="376" y="182" text-anchor="end" class="sub" style="font-size:10px">updated 2026-12-15 04:59 UTC</text>
 </svg>
