@@ -1,13 +1,12 @@
-#!/usr/bin/env python3 test
+#!/usr/bin/env python3
 """
-Make three profile cards as SVG files. No other website is needed.
+Generate the profile cards and contribution snakes from GitHub data.
 
   streak.svg     -> total contributions, current streak, longest streak
   stats.svg      -> repos, stars, followers, pull requests, issues
   languages.svg  -> top languages from your public repos
 
-It reads your data from the GitHub GraphQL API, so it never breaks
-because a free community server is down or out of rate limit.
+Both snake themes use the same calendar as the streak card.
 
 Run on GitHub Actions (see .github/workflows/profile.yml) or on your PC:
 
@@ -23,6 +22,8 @@ import sys
 import urllib.request
 from html import escape
 
+from generate_snake import LEVELS, snake_svg
+
 
 def utcnow():
     """Current UTC time (no timezone object, simple to compare)."""
@@ -31,7 +32,7 @@ def utcnow():
 
 API = "https://api.github.com/graphql"
 
-# ---------- colors (same green as your typing text: 00FF9D) ----------
+# ---------- colors ----------
 BG = "#0d1117"
 BORDER = "#30363d"
 TEXT = "#c9d1d9"
@@ -79,7 +80,7 @@ def fetch_profile(login, token):
         end = min(dt.datetime(year, 12, 31, 23, 59, 59), now)
         years.append(
             'y%d: contributionsCollection(from:"%sZ", to:"%sZ")'
-            "{contributionCalendar{weeks{contributionDays{date contributionCount}}}}"
+            "{contributionCalendar{weeks{contributionDays{date contributionCount contributionLevel}}}}"
             % (year, start.isoformat(), end.isoformat())
         )
 
@@ -99,11 +100,14 @@ def fetch_profile(login, token):
     user = gql(query, token)["user"]
 
     days = {}
+    levels = {}
     for key, value in user.items():
         if key.startswith("y") and key[1:].isdigit():
             for week in value["contributionCalendar"]["weeks"]:
                 for day in week["contributionDays"]:
-                    days[dt.date.fromisoformat(day["date"])] = day["contributionCount"]
+                    date = dt.date.fromisoformat(day["date"])
+                    days[date] = day["contributionCount"]
+                    levels[date] = day["contributionLevel"]
 
     repos = user["repositories"]["nodes"]
     languages = {}
@@ -116,6 +120,7 @@ def fetch_profile(login, token):
     return {
         "created": created.date(),
         "days": days,
+        "levels": levels,
         "repo_count": user["repositories"]["totalCount"],
         "stars": sum(r["stargazerCount"] for r in repos),
         "followers": user["followers"]["totalCount"],
@@ -204,8 +209,8 @@ def svg_open(width, height, title):
   .title {{ font-size: 17px; font-weight: 700; fill: {ACCENT}; }}
   .row   {{ font-size: 14px; fill: {TEXT}; }}
   .val   {{ font-size: 14px; font-weight: 700; fill: {TEXT}; }}
-  .fade  {{ opacity: 0; animation: fade .6s ease forwards; }}
-  @keyframes fade {{ to {{ opacity: 1; }} }}
+  .fade  {{ animation: fade .6s ease backwards; }}
+  @keyframes fade {{ from {{ opacity: 0; }} }}
   @keyframes ring {{ from {{ stroke-dashoffset: var(--len); }} }}
   .ring {{ animation: ring 1.2s ease-out; }}
   @media (prefers-reduced-motion: reduce) {{
@@ -350,6 +355,7 @@ def demo_data():
     return {
         "created": today - dt.timedelta(days=119),
         "days": days,
+        "levels": {date: LEVELS[min(4, count)] for date, count in days.items()},
         "repo_count": 12,
         "stars": 7,
         "followers": 18,
@@ -388,6 +394,8 @@ def main():
         "streak.svg": streak_card(data, today, updated),
         "stats.svg": stats_card(data, updated),
         "languages.svg": languages_card(data, updated),
+        "snake.svg": snake_svg(data["levels"], today, "light"),
+        "snake-neon.svg": snake_svg(data["levels"], today, "dark"),
     }
     for name, svg in files.items():
         with open(os.path.join(args.out, name), "w", encoding="utf-8") as f:
