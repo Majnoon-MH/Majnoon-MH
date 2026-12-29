@@ -56,17 +56,17 @@ I wanted a watchlist I could keep on my own device. KinoKeeps tracks movies, sho
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/output/snake-neon.svg">
-    <img width="896" alt="A snake collects my GitHub contribution squares one week at a time." src="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/output/snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/refs/heads/output/snake-neon.svg">
+    <img width="896" alt="A snake collects my GitHub contribution squares one week at a time." src="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/refs/heads/output/snake.svg">
   </picture>
 </p>
 
 <p align="center">
-  <img width="800" src="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/output/streak.svg" alt="Total contributions, current streak, and longest streak">
+  <img width="800" src="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/refs/heads/output/streak.svg" alt="Total contributions, current streak, and longest streak">
 </p>
 <p align="center">
-  <img width="390" src="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/output/stats.svg" alt="Public repositories, stars, followers, pull requests, and issues">
-  <img width="390" src="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/output/languages.svg" alt="Languages in my public repositories">
+  <img width="390" src="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/refs/heads/output/stats.svg" alt="Public repositories, stars, followers, pull requests, and issues">
+  <img width="390" src="https://raw.githubusercontent.com/Majnoon-MH/Majnoon-MH/refs/heads/output/languages.svg" alt="Languages in my public repositories">
 </p>
 
 <p align="center">
